@@ -117,7 +117,7 @@ elif menu == "2. 더존 ERP-증빙 자동 대사":
         color = '#ffcccc' if val != '일치' else ''
         return f'background-color: {color}'
     
-    st.dataframe(errors_only.style.applymap(highlight_errors, subset=['검증결과']), use_container_width=True)
+    st.dataframe(errors_only.style.map(highlight_errors, subset=['검증결과']), use_container_width=True)
 
 # --- 3. 회계 전표 오류 유형 시각화 ---
 elif menu == "3. 회계 오류 시각화 리포트":
